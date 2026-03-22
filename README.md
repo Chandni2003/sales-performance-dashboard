@@ -91,9 +91,6 @@ SALE RECORD PROJECT/
 
 ## 📸 Dashboard Preview
 
-(Add your screenshot here)
-
-Example:
 ![Dashboard](dashboard/dashboard.jpg)
 
 ---
